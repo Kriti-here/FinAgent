@@ -1,0 +1,76 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# Environment & secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+*.key.json
+key.json
+*credentials*
+*service-account*
+*serviceaccount*
+
+# Vercel internal directory
+.vercel/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+scratch/
+tmp/
+
+.env*
+!.env.example
+
+# Local SQLite databases and WAL files
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Local import database (contains client financial data)
+data/local-imports/
+
+# Local review, case, and outreach state directories
+data/local-reviews/
+data/local-cases/
+data/local-outreach/
+
+# Local backup and offboarding archives
+backups/
+*.backup/
+.decisionforge-offboard-*/
+
+# Audit reports and generated/archived docs
+AUDIT_REPORT*.md
+docs/screens/
+docs/charts/
+
+# Local runtime state and legacy cache files
+data/explanation_cache.json
+data/communication_cache.json
+data/client_registry.json
+data/client_registry.json.lock
+data/client_column_mappings.json
+
+# Editor, coverage, and log artifacts
+.vscode/
+.idea/
+coverage/
+*.log

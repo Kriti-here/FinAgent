@@ -1,0 +1,68 @@
+{
+  "name": "finagent",
+  "version": "1.0.0",
+  "description": "FinAgent GST reconciliation, evidence-backed audit investigation, and period close workflow",
+  "main": "index.js",
+  "engines": {
+    "node": "24.x"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node --env-file-if-exists=.env server.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test tests/*.test.cjs && python -m pytest -q",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:browser": "node --test tests/browser/phase5.test.cjs tests/browser/public-routing.test.cjs",
+    "test:agent": "node --test tests/agent-close-e2e.test.cjs",
+    "test:pilot": "node --test tests/pilot-deployment.cjs",
+    "pilot:scorecard": "node scripts/pilot-scorecard.cjs",
+    "seed:demo": "node scripts/seed-demo.cjs",
+    "demo:agent": "node scripts/agent-demo.cjs",
+    "test:demo": "node --test tests/browser/agent-demo.cjs",
+    "screenshots": "node scripts/screenshot_pages.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/fraunces": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "@google-cloud/bigquery": "^8.3.1",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "cors": "^2.8.6",
+    "csv-parse": "7.0.3",
+    "express": "^5.3.0",
+    "gsap": "3.15.1",
+    "lenis": "1.3.30",
+    "lucide-react": "^1.23.0",
+    "material-symbols": "0.50.0",
+    "multer": "^2.5.0",
+    "pdfkit": "^0.21.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "recharts": "^3.9.2",
+    "three": "0.183.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.2",
+    "@vitejs/plugin-react": "^6.0.3",
+    "autoprefixer": "^10.5.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "postcss": "^8.5.16",
+    "puppeteer-core": "^25.19.0",
+    "tailwindcss": "^4.3.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
