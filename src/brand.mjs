@@ -11,7 +11,7 @@ export const brand = {
   description,
   browserTitle: `${name} — ${tagline}`,
   publicUrl: 'https://decisionforge-eosin.vercel.app/',
-  repositoryUrl: 'https://github.com/abhinavtiwary15/Decisionforge',
+  repositoryUrl: 'https://github.com/Kriti-here/FinAgent',
   logo: {
     favicon: '/favicon.png',
     socialImage: '/finagent-social.png',
