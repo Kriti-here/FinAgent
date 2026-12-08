@@ -131,20 +131,6 @@ docs/        evaluation, decisions, operations guide, design
 data/        synthetic purchase registers and GSTR-2B files (500, 5,000, 50,000 rows)
 ```
 
-## Project history
-
-FinAgent was first built as DecisionForge, a Gen AI hackathon project covering reconciliation, risk scoring, imports, BigQuery views and grounded Gemini explanations. The rename and the agent layer came later.
-- **Baseline before the Homingo event:** commit `02b2b4200e7380dccb0f32bcdd88f7d6bae08665`.
-- **Built during Homingo Hack Days:** the case investigation agent and its multi-step loop, approved supplier outreach with reminders, evidence versions and CA sign-off, the firm close board, signed close packs (PDF and JSON), client upload links, firm memory, import-exception review, backup/restore/offboarding tools, open demo mode, and the FinAgent landing page and Documentation Centre.
-- Earlier history: https://github.com/abhinavtiwary15/Decisionforge
-
-## Limitations and next steps
-
-- Live Gmail delivery is unverified; the demo mailbox is simulated.
-- Login is a bearer-token layer. Firebase or SSO is planned to replace it in `server/access.js`.
-- GSTR-3B tie-out, amendments (B2BA, CDNR) and the 180-day reversal rule are not implemented.
-- No CA pilot has been run, so time savings are unmeasured.
-
 ## License
 
 [MIT](LICENSE). Font and icon packages keep their own licenses (SIL OFL, Apache-2.0, ISC and MIT). `gsap` ships under its own "standard no charge" license; review it before commercial redistribution.
